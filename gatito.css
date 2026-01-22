@@ -1,0 +1,79 @@
+body { background-image:url(gato.jpeg);
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #fda2a2f5;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    img {
+      max-width: 250px;
+      margin-bottom: 20px;
+      margin-top: 20px;
+      border-radius: 5px;
+      box-shadow: 2px 7px 15px;   
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+
+    }
+
+    button {
+      padding: 15px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 1px 5px 15px;
+     
+      
+      
+    }
+      
+ 
+
+    #yes {
+      background: #ff4d6d;
+      color: rgb(247, 241, 241) , black;
+      z-index: 2;
+     
+    }
+   
+
+
+    #no {
+      background: #ccc;
+      color: black;
+      z-index: 1;
+    }
+
+    .fullscreen-yes {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      font-size: 40px;
+      border-radius: 0;
+    }
+
+    .message {
+      display: none;
+      font-size: 26px;
+      color: #ff1a4b;
+      margin-top: 20px;
+    }

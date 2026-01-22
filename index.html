@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gatito</title>
+    <link rel="stylesheet" href="gatito.css">
+</head>
+
+<body>
+  <div class="container">
+    <!-- CAMBIA LA RUTA SI ES NECESARIO -->
+    <img src="gato.jpeg" alt="¿Me perdonas?">
+
+    <div class="buttons">
+      <button id="yes">Sí</button>
+      <button id="no">No</button>
+    </div>
+
+    <div class="message" id="message">
+      💖 Sabía que me perdonarías, te amo 💖
+    </div>
+  </div>
+
+  <script>
+ 
+  const yesBtn = document.getElementById("yes");
+  const noBtn = document.getElementById("no");
+  const message = document.getElementById("message");
+
+  let scale = 1;
+  let permitidoSalir = false;
+
+  // 🔒 Bloquear salida de la página
+  window.addEventListener("beforeunload", (e) => {
+    if (!permitidoSalir) {
+      e.preventDefault();
+      e.returnValue = "";
+    }
+  });
+
+  noBtn.addEventListener("click", () => {
+    scale += 0.4;
+    yesBtn.style.transform = `scale(${scale})`;
+
+    if (scale >= 5) {
+      yesBtn.classList.add("fullscreen-yes");
+      noBtn.style.display = "none";
+    }
+  });
+
+  yesBtn.addEventListener("click", () => {
+    permitidoSalir = true; // 🔓 ya puede salir
+
+    message.style.display = "block";
+    yesBtn.style.display = "none";
+    noBtn.style.display = "none";
+  });
+</script>
+
+</script>
+
+  
+</html>
